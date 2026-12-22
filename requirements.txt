@@ -18,7 +18,7 @@ diagnostic-analysis==1.9.3
 diagnostic-common-diagnostics==1.9.3
 diagnostic-updater==1.9.3
 distro==1.4.0
-docutils==0.16
+docutils==0.23.1
 dynamic-reconfigure==1.5.50
 Fuzzy==1.2.2
 gazebo-plugins==2.5.19
